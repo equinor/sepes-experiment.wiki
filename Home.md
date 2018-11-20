@@ -4,3 +4,29 @@ A solution where vendors can validate their solutions against valuable productio
 The current proposal is to have the vendor install its solution into a cloud network. That network will lose all access to the internet when it gets access to the valuable data. Only remaining access trough a remote desktop like solution.  Internet will never be enabled to that network again.
 
 Most of this project code will be setup of the sandbox, and tooling to make the life of the vendor easier given these constraints.
+
+# Business Features (Functional requirements)
+## Critical Features.
+Only requirements that if removed makes the whole solutions useless should be critical. Must rethink the whole project is one of the Critical requirements becomes unfeasible.
+* Secure Network Jail.
+* Secure Gateway/Bastion.
+* Secure access to customer data.
+* Users can only create whitelisted Azure resources in the correct network.
+* Easy switch from open to closed.
+
+## Hi Impact Features.
+* Can create and access other Azure resources than VMs in a secure way.
+* Give customer employees special access to sandbox.
+* One click deploys of new sandboxes.
+* Snapshot of sandbox before closing and restore from snapshot.
+* Give warnings and destroy sandboxes that have lived to long.
+* System for vendor to hide and encrypt the solutions from the customer.
+
+## Nice To Have Features.
+* Web Ui
+
+# Operational Features
+* Open Source and Open development
+* The solutions should be low maintenance when deployed
+* Continues hi quality code trough using automated testing and deployment.
+* Security from day 0.
