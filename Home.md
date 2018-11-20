@@ -5,7 +5,7 @@ The current proposal is to have the vendor install its solution into a cloud net
 
 Most of this project code will be setup of the sandbox, and tooling to make the life of the vendor easier given these constraints.
 
-# Business Features (Functional requirements)
+# Business Features
 ## Critical Features.
 Only requirements that if removed makes the whole solutions useless should be critical. Must rethink the whole project is one of the Critical requirements becomes unfeasible.
 * Secure Network Jail.
