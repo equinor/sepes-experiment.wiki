@@ -5,6 +5,17 @@ The current proposal is to have the vendor install its solution into a Azure vir
 
 Most of this project code will be setup of the sandbox, and tooling to make the life of the vendor easier given these constraints.
 
+# High level road map.
+1. Run experiments to validate critical features and reduse risks.
+2. MVP/Prototype.
+   * Have a opensource prof of the concept that we can use as starting point to when its needed.
+   * Must at the very least have a runbook for creation, switching and deletion of sandboxes.
+   * Should have some automation but may have significant (day worth) of configuration and setup.
+3. Road to maturity.
+   * Focus on automation, security and vendor convenience.
+   * If project gains traction focus on community building.
+
+
 # Business Features
 ## Critical Features.
 Only requirements that if removed makes the whole solutions useless should be critical. Must rethink the whole project is one of the Critical requirements becomes unfeasible.
