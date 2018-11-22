@@ -1,5 +1,5 @@
 # Summary
-A solution where vendors can validate their solutions against valuable production data. With a system that is very resistant to exfiltration of data.
+A solution where vendors can validate their solutions against private production data. With a system that is very resistant to exfiltration of data.
 
 The current proposal is to have the vendor install its solution into a Azure virtual network. That network will lose all access to the internet when it gets access to the valuable data. Only remaining access trough a remote desktop like solution.  Internet will never be enabled to that network again.
 
@@ -30,3 +30,13 @@ Only requirements that if removed makes the whole solutions useless should be cr
 * The solutions should be low maintenance when deployed
 * Continues hi quality code trough using automated testing and deployment.
 * Security from day 0.
+
+# Risks
+* Escape from gateway/bastion.
+* Escape thought unknown Azure feature or configuration.
+* Creation of unsafe resources.
+* Too hard to automate.
+* Too annoying to use.
+* Plan is not secure enough for data owners.
+* Not what the market wants or need.
+
